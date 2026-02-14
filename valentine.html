@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will You Be My Valentine? 💘</title>
+  <style>
+    body {
+      background: #fff0f5;
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    img {
+      width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    h1 {
+      color: #ff4d6d;
+      margin-top: 20px;
+    }
+    button {
+      padding: 15px 30px;
+      margin: 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+    .no {
+      background: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <img src="odin.jpeg" alt="Romantic Couple">
+
+  <h1>Will you be my Valentine? 💖</h1>
+
+  <button class="yes" onclick="yesClicked()">Yes 💕</button>
+  <button class="no" onclick="noClicked()">No 🙈</button>
+
+  <script>
+    function yesClicked() {
+      alert("Yayyyy! ❤️ I knew you’d say yes! 💑💖");
+    }
+    function noClicked() {
+      alert("Please think again 🥺💔");
+    }
+  </script>
+
+</body>
+</html>
